@@ -12,6 +12,13 @@
     </a>  
 </p>
 
+> [!TIP]
+> **Add face liveness checks to your app with DeepFakeShield**
+>
+> Run face liveness checks from your backend with a hosted API. Start with an API credit pack and integrate without purchasing a lifetime SDK license.
+>
+> **[Explore the Face Liveness API](https://deepfakeshield.online/deepfake-detection-api/)** · [Read the API reference](https://deepfakeshield.online/deepfake-detection-api/docs/)
+
 ### 📰 _Recognito Developer News_
 - <img src="https://github.com/user-attachments/assets/59da5e7c-9a2e-40c4-821b-5b1e05fb905b" alt="home" width="30"> 1:1 & 1:N [**Windows .NET Demo for Face Recognition, Liveness Detection**](https://github.com/recognito-vision/FaceRecognition-LivenessDetection-CSharp-.Net).
 - Global Coverage [**ID Card/Passport OCR Mobile Demo**](https://github.com/recognito-vision/Android-ID-Document-Recognition/tree/main) and [**ID Document Recognition Server Demo**](https://github.com/recognito-vision/Linux-ID-Document-Recognition).
